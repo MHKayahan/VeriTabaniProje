@@ -1,0 +1,26 @@
+Piston • Kullanılan bileşenler
+
+Bu paketin çalışması için Java 21 ve PostgreSQL gerekir. Java ve PostgreSQL
+sunucusu ZIP içinde dağıtılmaz. Aşağıdaki bileşenler uygulamayla gelir.
+
+PostgreSQL JDBC sürücüsü 42.7.8
+https://jdbc.postgresql.org/
+Sürücü lisansı • lib/LICENSE.txt
+
+Inter 400 ve 700, Rasmus Andersson
+https://rsms.me/inter/
+SIL Open Font License • public/OFL.txt
+
+Lucide simgeleri
+https://lucide.dev/
+Lisans ve telif bildirimi • public/LUCIDE.txt
+
+Giriş sayfasındaki atölye fotoğrafı • Unsplash
+https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=1500&q=85
+https://unsplash.com/license
+Kullanılan kopya public/garaj.jpg dosyasındadır. Markalı bir dağıtım öncesi
+görsel ve ticari adın kullanım haklarını ayrıca gözden geçirin.
+
+ER ve UML diyagramları için Graphviz kullanıldı.
+Çizim girdileri ve çevrimdışı SVG çıktıları docs altındadır.
+https://graphviz.org/

@@ -1,0 +1,23 @@
+digraph ER {
+  graph [bgcolor="#ffffff", rankdir=TB, nodesep=.36, ranksep=.63, splines=polyline, pad=".2", fontname="DejaVu Sans"]
+  node [shape=box,style="rounded,filled",fillcolor="#eef4ff",color="#8fadf2",penwidth=1.2,fontname="DejaVu Sans Bold",fontcolor="#17366e",fontsize=13,margin=".17,.11"]
+  edge [color="#8298b7",penwidth=1.2,arrowsize=.66,arrowhead=crow,arrowtail=tee,dir=both,fontname="DejaVu Sans",fontsize=10,fontcolor="#42587b"]
+  musteri [label="Müşteri"];arac [label="Araç"];emir [label="İş emri",fillcolor="#215ff0",fontcolor="white"];parca [label="Parça"];
+  kalem [label="İş emri kalemi"];odeme [label="Ödeme"];fatura [label="Servis fişi"];stok [label="Stok hareketi"];
+  olay [label="İşlem geçmişi"];talep [label="Parça talebi"];hesap [label="Hesap"];teklif [label="Teklif"];t_kalem [label="Teklif kalemi"];saglik [label="Sağlık puanı"];randevu [label="Randevu"];
+  musteri -> arac [label=" sahip olur"];
+  musteri -> hesap [label=" panel erişimi",arrowhead=tee,style=dashed];
+  arac -> saglik [arrowhead=tee];
+  arac -> randevu;arac -> emir;
+  hesap -> emir [label=" usta"];
+  randevu -> emir [style=dashed,arrowhead=tee];
+  emir -> olay;emir -> fatura [arrowhead=tee,style=dashed];emir -> teklif;emir -> kalem;emir -> talep; emir -> stok [style=dashed];
+  fatura -> odeme;teklif -> t_kalem;
+  {rank=same; fatura;teklif;olay;kalem;talep;stok;}
+  {rank=same; odeme;t_kalem;}
+  parca -> kalem [dir=both,arrowhead=crow,arrowtail=tee,constraint=false];
+  parca -> talep [dir=both,arrowhead=crow,arrowtail=tee,constraint=false];
+  parca -> stok [dir=both,arrowhead=crow,arrowtail=tee,constraint=false];
+  parca -> t_kalem [dir=both,arrowhead=crow,arrowtail=tee,constraint=false];
+  talep -> parca [style=invis,weight=10];
+}

@@ -1,0 +1,49 @@
+Piston 1.0 • 27 Aralık 2026
+Çalışma ortamı Linux, OpenJDK 21, PostgreSQL 18.6, Chromium.
+
+YENİDEN ÇALIŞTIRILABİLEN VERİTABANI KONTROLLERİ
+
+Önce BASLAT.bat ile demo veritabanını kurun. TEST.bat veya Java 21 ile
+java -cp lib/postgresql.jar tests/SqlTest.java komutunu proje klasöründe
+çalıştırın. Test, deneme kullanıcısının usta rolünde bulunmasını bekler.
+Testler sonunda ROLLBACK ile deneme kayıtları kaldırılır. PostgreSQL sıra
+üreteçleri ilerleyebilir. Kimlik numaralarında boşluk olması normaldir.
+
+13 kontrol geçti
+• Geçmiş yokken puan boş kalır.
+• Yetersiz stok reddedilir.
+• Kalem eklenince stok düşer.
+• Onaylanan teklif sürümü arşivlenir.
+• Hazır olmayan iş kapatılamaz.
+• Servis fişi toplamı doğru hesaplanır.
+• Fazla ödeme reddedilir.
+• Kilometre geri alınamaz.
+• Kilometre güncellemesi puanı değiştirir.
+• Yarı ömürden önceki değişimde erken uyarı çıkar.
+• İptal stoğu iade eder.
+• Risk listesi %80 eşiğini içerir.
+• Dönem maliyet raporu fiş tutarını içerir.
+
+EK UYGULAMA KONTROLLERİ
+
+Ayrı geçici veritabanlarında HTTP üzerinden yapılan 152 istekli akışta
+başarılı ve beklenen hatalı yanıtlar doğrulandı. Denemeler yanlış parola,
+yetkisiz rol, müşteri sahipliği, müşteri-araç-parça-taslak oluşturma ve
+düzenleme, bağlı kaydı silme engeli, eski sürümle çakışma, boş işletme
+kurulumu, parola değişimi, hesap kapatma, randevu çakışması ve ödeme
+geri alma kontrollerini içerdi. İki farklı oturumun son parçayı aynı anda
+istediği denemede tek kabul, tek ret ve sıfır stok gözlendi.
+
+Tarayıcıda üç ayrı kullanıcı oturumu açıldı. Stok eksiği, miktarın korunması,
+ustanın talebi, yöneticinin girişi, parça ekleme ve iade, teklif, müşteri
+onayı, teslim ve iki ödeme, fiş içeriği, yeni araç kabulü, taslak silme,
+müşteri arama ve randevu onayı izlendi. 390 piksel genişliğinde pano ve
+masaüstü görünümü de kontrol edildi. HTTPS modu yerel test sertifikasıyla
+aynı makinede doğrulandı.
+
+KAPSAM SINIRI
+
+Windows komut dosyaları Windows üzerinde çalıştırılmadı. Gerçek yazıcı,
+çok cihazlı kurum ağı, gerçek banka işlemi, yoğun kullanıcı yükü, saha
+güvenliği ve üretim yedeğinin geri yüklenmesi sınanmadı. Testler bir
+ticari dağıtım veya güvenlik onayı değildir.

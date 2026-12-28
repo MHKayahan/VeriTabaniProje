@@ -1,0 +1,21 @@
+digraph durum {
+ graph [bgcolor="white",rankdir=TB,nodesep=.65,ranksep=.39,pad=".22",splines=spline]
+ node [shape=box,style="rounded,filled",fillcolor="#eff4ff",color="#9bb7f2",penwidth=1.25,fontname="DejaVu Sans Bold",fontcolor="#203d77",fontsize=14,margin=".24,.14"]
+ edge [color="#718aae",penwidth=1.25,arrowsize=.73,fontname="DejaVu Sans",fontcolor="#3c567c",fontsize=11]
+ start [shape=circle,label="",width=.16,height=.16,fixedsize=true,color="#122a4e",fillcolor="#122a4e"]
+ end [shape=doublecircle,label="",width=.17,height=.17,fixedsize=true,color="#122a4e",fillcolor="#122a4e"]
+ draft [label="Taslak"]; waiting [label="Onay bekliyor",fillcolor="#fff3db",color="#e5bf74",fontcolor="#925a0e"]
+ work [label="İşlemde",fillcolor="#215ff0",fontcolor="white"];ready [label="Teslime hazır"];closed [label="Teslim edildi",fillcolor="#e1faee",color="#6ab99c",fontcolor="#196c53"];cancel [label="İptal",fillcolor="#ffeeee",color="#df9797",fontcolor="#ab343a"]
+ start -> draft [label=" araç kabul"]
+ draft -> waiting [label=" teklif gönder / arşivle"]
+ waiting -> work [label=" onayla"]
+ waiting -> draft [label=" revizyon iste",color="#d19730"]
+ work -> draft [label=" yönetici / yeniden teklif",color="#d19730"]
+ work -> ready [label=" yapılan işlemi kaydet"]
+ ready -> work [label=" tekrar aç"]
+ ready -> closed [label=" teslim et / sp_kapat"]
+ draft -> cancel [label=" iptal / stok iadesi"]
+ waiting -> cancel [label=" iptal"]
+ closed -> end;cancel -> end;
+ {rank=same;work;cancel}
+}

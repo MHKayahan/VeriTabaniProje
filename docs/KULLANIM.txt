@@ -1,0 +1,134 @@
+PİSTON   /   Günlük kullanım ve işletmeye geçiş
+
+1   İlk kurulum
+
+Örnek veriler ve hazır hesaplar yalnızca BASLAT.bat ile açılır. Gerçek işletme
+modu ISLETME.bat ile başlar. Yetkili kişi ilk kurulumda servisin adını, yönetici
+adını, kullanıcı adını ve en az 10 karakterli bir şifreyi girer. Ardından giriş
+yapar. İlk kurulum bilgisayarında yetkisiz kişiler bulunmamalıdır.
+
+Ayarlar bölümünde servis adı, telefon ve adresi düzenleyin. Bu bilgiler yeni
+servis fişine kopyalanır. Her personel için ayrı kullanıcı açın. Ustanın açık
+işi varsa önce diğer ustaya devredin. Müşteriler > ilgili kişi > Hesap aç ile
+o kişinin araçlarına bağlı panel erişimi verilir. Ekip ve müşteri hesapları
+kapatılabilir, yeniden açılabilir veya yönetici tarafından yeni şifre verilebilir.
+Şifresini değiştiren kullanıcı yeniden giriş yapar. Bir saat işlem yapmayan
+oturum kapanır. Şifrenizi müşteri bilgilerine veya açıklama alanlarına yazmayın.
+
+2   Araç kabulü
+
+Servis panosu > Araç kabul. Kayıtlı bir plakayı seçin ya da “+ Yeni araç”
+ile araç açın. Mevcut müşteriyi seçebilir veya yeni kişiyi aynı anda
+kaydedebilirsiniz. Usta, km ve talep zorunludur. Tekrar kayıt ve geriye
+kilometre hatasında işlem bütünüyle geri alınır. Form üzerindeki alanlar korunur.
+Aynı plakada ikinci açık iş emri oluşturulamaz. Hatalı boş taslak silinebilir.
+Stok, teklif veya randevu geçmişi olan taslak için gerekçeli iptal kullanılır.
+Kabul ile kaydedilen kilometre, iş iptal edilse de araçta korunur.
+
+Randevu akışında müşteri saat ister. Yönetici talebi onaylar veya neden
+belirterek iptal eder. Aktif randevudan araç kabul edilebilir. Tek kabul
+masası için 08.00–18.30 arasında yarım saatlik başlangıçlar kullanılır. Servisin
+çalışma günleri ayrıca modellenmedi. Onay, tamir süresi taahhüdü oluşturmaz.
+
+3   Usta, stok ve teklif
+
+Usta kendi işini açar. Teklifi düzenle ile yapılacak işleri ve işçilik tutarını
+kaydeder. Stok kodundan veya parça adından arar, doğru satırı seçip adet girer.
+Kartın birim fiyatı ve ömür sınırları o anda kopyalanır. Aynı parçaya tekrar
+Ekle derseniz adet artar. Kalem satırındaki kalem simgesi toplam adedi değiştirir.
+Çöp kutusu satırı çıkarıp stoğu iade eder. Teklifi göndermeden önce kontrol edin.
+
+Stok yetmezse seçilen parça, adet ve iş emri korunur. Usta “Stok iste” ile
+gereken adedi iletir. Yönetici talebi panoda veya Parça ve stok altında görür.
+Stok girişi gerçek mal geldiğinde yapılmalıdır. Yönetici stok hareketini ve
+gerekçesini kaydeder. Usta bekleyen talebin yanındaki Ekle ile malzemeyi ayırır.
+Yönetici aynı işlemi kendi taslağında “Stok girişi” ile yapabilir. Stok
+girişi kendiliğinden satış oluşturmaz. Gerekmeyen talebi × ile kapatın.
+
+Stok adedi kullanılabilir miktardır. Taslak iş emrinde ayrılan parçalar bu
+sayıdan düşülür. İptal, taslaktan çıkarma ve adet azaltma stok iadesi oluşturur.
+Teslimde ikinci kez düşülmez. Eşik dahil kritik parçalar listelenir. Stok
+çıkışı depo kaybı veya sayım düzeltmesi içindir. Her harekette neden girin.
+Aynı bakım kalemi için aynı parça kartını kullanın. Farklı stok kodları
+birbirinin muadili olarak eşleştirilmez. Örnekteki fiyat ve ömürler deneme
+değerleridir. Gerçek araçta üretici için geçerli bakım planını kullanın.
+
+4   Onay ve teslim
+
+Teklif müşteriye sunulunca satırlar kilitlenir. Müşteri işlemleri onaylar
+veya gerekçeyle değişiklik ister. Değişiklik talebi teklifi taslağa döndürür.
+Ayrılmış parçalar korunur. Taslak müşteriye tekrar sunuluncaya kadar yalnızca
+servis ekibinde görünür. Her sunumda ayrı bir teklif ve o ana ait kalemler
+saklanır. Müşteri hesabı bulunmuyorsa yönetici telefonda veya serviste aldığı
+gerçek onayı veren kişiyi yazar. İş başladıktan sonra tutar değişecekse
+yönetici yeni teklif sürecini açar. Montajı yapılmış parçaları fiziksel
+olarak geri almadan iade işlemi yapmayın.
+
+Usta “İşi tamamla” ile yapılan çalışmayı yazar. Yönetici “Teslim ve tahsilat”
+ile teslim eder. Ödemesiz teslim için sıfır, kısmi ödeme için alınan tutarı
+girin. Kalan tutar Tahsilatlar bölümünden takip edilir. Para birimi TL.
+Girdiğiniz birim fiyat ve işçilik müşteriye gösterilen son tutarlardır.
+Kart ve EFT seçimi ödeme yöntemini kaydeder. Bankadan tahsilat yapmaz.
+Kapanan iş emrinde fiş yazdırılabilir veya PDF olarak kaydedilebilir.
+Servis fişi mali belge, e-Fatura veya e-Arşiv değildir. Vergi muhasebesi,
+banka entegrasyonu, iade ve iptal edilmiş tahsilat düzeltme akışı kapsam dışıdır.
+
+5   Sağlık takibi ve raporlar
+
+Araç ekranında, son tamamlanan değişimin tarihi ve kilometresi her kart
+için ayrı takip edilir. Son değişimden beri geçen km / km sınırı ile geçen
+gün / gün sınırından büyük olanı kullanılır. İkisi de boşsa o kalem izlenmez.
+En yüksek kullanım oranı %80 olduğunda araç riskli listeye girer. En çok
+kullanılan kalem %85 ise puan 15 olur. Kayıt yoksa “Veri yok” görünür.
+%50’den önce tekrar eklenirse erken değişim uyarısı çıkar. Bu bir kontrol
+hatırlatmasıdır. Teknik muayene veya kesin garanti kararı vermez.
+
+Raporlar altında ilk bölüm güncel bakım riskidir. Tarih filtresi ikinci
+bölümdeki maliyetleri yönetir. Aynı marka ve model için dönem içinde en az
+bir kapalı işi olan araç başına toplam maliyet karşılaştırılır. Bakiye
+kalsa bile tam servis tutarı hesaba girer. Hiç işlem görmemiş araçlar
+maliyet ortalamasını düşürmez.
+
+6   Hızlı kullanım
+
+Ctrl+K ile genel arama. Bir satıra tıklayarak ilgili kartı açın. Dar ekranda
+sol üstte menü bulunur. Üstteki yenile simgesi veriyi tekrar çeker. Aynı sunucuda
+başka kullanıcı işlem yaptığında görünen sayfa, açık bir form düzenlenmiyorsa
+yaklaşık 12 saniyede kontrol edilir. pgAdmin’den yapılan doğrudan değişiklikleri
+görmek için yenile düğmesini kullanın. pgAdmin sonuçları da önceki sorguya
+aittir. Bir ekleme sonrasında Query Tool içinde SELECT sorgusunu tekrar çalıştırın.
+İki kullanıcıyı aynı anda göstermek için iki farklı tarayıcı veya biri normal,
+diğeri gizli iki pencere kullanın. Aynı profilin sekmeleri oturumu paylaşır.
+
+7   Kurum içi HTTPS seçeneği
+
+İlk yönetici kurulumu yalnızca ISLETME.bat ile tamamlanır. İsteğe bağlı
+AG_ISLETME.bat aynı veritabanını ve 8789 numaralı portu kullanır. Yerel
+sürümü önce kapatın. Kurum ağında yönetici tarafından hazırlanmış, tarayıcıların
+güvendiği ve özel IPv4 adresi sertifikadaki IP SAN alanıyla eşleşen PKCS12
+dosyası gerekir. Özel anahtar ve depo aynı parolayı kullanmalıdır. Özel
+adresi, sertifika dosyasının yolunu ve parolayı girin. Terminalin yazdığı
+https adresini aynı ağdaki yetkili cihazlardan açın. Sertifika uyarılarını
+geçmeyin. İzinleri yalnızca gerekli iç ağ cihazlarıyla sınırlayın. İnternete
+port açmayın. Deneme modunda ağ yayını yoktur. Postgres bağlantısı aynı
+bilgisayarda kalır.
+
+8   Yedek, veri kapsamı ve sınırlar
+
+YEDEKLE.bat PostgreSQL pg_dump.exe kullanır. Kullanıcı, port ve parola
+ile seçtiğiniz veritabanını yedek klasörüne çıkarır. Yedek özel nitelikte
+müşteri ve hesap verisi barındırır. Şifreli, erişimi kısıtlı bir depoya
+taşıyın ve proje paylaşımına katmayın. Geri yükleme denemesinde pgAdmin’de
+yeni bir boş prova veritabanı oluşturun. Restore ile .backup dosyasını
+buraya seçin ve önce bu kopyanın kayıtlarını kontrol edin. Çalışan
+veritabanının üstüne deneme geri yüklemesi yapmayın.
+
+Uygulama tek servis ve sınırlı bir kayıt hacmi için pilot sürümdür. Kayıtlar
+PostgreSQL’de, işlem anındaki oturumlar Java belleğinde tutulur. Yüksek
+hacimde liste sorgularının sunucu tarafında sayfalanması gerekir. Veri
+aktarımı, araç sahibi değişimi, tedarikçi siparişi, çok şube, SMS, çevrim içi
+ödeme ve resmi muhasebe bağlantısı eklenmedi. Adres ve sertifika yönetimi
+kurumun sorumluluğundadır. Satış öncesi gerçek servis pilotu, muhasebe ve
+gizlilik değerlendirmesi, rol ve yük denetimi, kısıtlı PostgreSQL işletme
+hesabı, yedek geri yükleme provası ve hata düzeltme süreci planlayın.
+Gerçek kullanımdan önce test verilerini kullanarak deneyin.

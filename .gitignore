@@ -1,0 +1,9 @@
+# Build & backup outputs
+build/
+yedek/
+
+# Presentation and report files (excluded from GitHub repo)
+docs/RAPOR.html
+docs/RAPOR.pdf
+docs/SUNUM.html
+docs/SUNUM.pdf
