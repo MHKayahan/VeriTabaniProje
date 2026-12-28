@@ -2,7 +2,8 @@
 build/
 yedek/
 
-# Presentation and report files (excluded from GitHub repo)
+# Presentation, report, and local-only readme files (excluded from GitHub repo)
+ONCE_OKU.txt
 docs/RAPOR.html
 docs/RAPOR.pdf
 docs/SUNUM.html
