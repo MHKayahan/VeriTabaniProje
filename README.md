@@ -33,6 +33,7 @@ Giriş ekranında tek tıkla **Yönetici**, **Usta** veya **Müşteri** olarak g
 
 - **`BASLAT.bat`** — Örnek verilerle demo modunu başlatır (`piston_demo`, port `8788`).
 - **`ISLETME.bat`** — Sıfır/boş veritabanıyla gerçek işletme modunu başlatır (`piston_servis`, port `8789`).
+- **`AG_ISLETME.bat`** — Yerel ağ (LAN) üzerinde PKCS12 sertifikasıyla HTTPS işletme modunu başlatır.
 - **`TEST.bat`** — Demo veritabanında 13 otomatik SQL doğrulama testini çalıştırır (`ROLLBACK` ile temizler).
 - **`DERLE.bat`** — `src/` altındaki Java kodları değiştirildiyse `Piston.jar` dosyasını yeniden derler.
 - **`YEDEKLE.bat`** — `pg_dump` ile veritabanının `.backup` yedeğini alır.
@@ -44,6 +45,7 @@ Giriş ekranında tek tıkla **Yönetici**, **Usta** veya **Müşteri** olarak g
 ├── sql/            # PostgreSQL şeması (tablolar, trigger, procedure, view) ve örnek veri
 ├── public/         # Çevrimdışı çalışan HTML/CSS/JS web arayüzü
 ├── tests/          # Otomatik veritabanı doğrulama testleri (SqlTest.java)
+├── docs/           # ER/UML diyagramları, kullanım kılavuzu ve ekran görüntüleri
 ├── lib/            # PostgreSQL JDBC sürücüsü
 └── Piston.jar      # Derlenmiş çalıştırılabilir uygulama paketi
 ```
